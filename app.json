@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "DCWDLeakRepairApp",
+    "slug": "DCWDLeakRepairApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to location to show your position on the map and nearby leak reports.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs access to location to show your position on the map and nearby leak reports.",
+        "NSCameraUsageDescription": "This app needs access to camera to take photos for investigation reports.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to photo library to select images for investigation reports.",
+        "NSMicrophoneUsageDescription": "This app needs access to microphone for camera functionality."
+      },
+      "bundleIdentifier": "com.dcwdvps.DCWDLeakRepairApp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "com.dcwdvps.DCWDLeakRepairApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-camera",
+      "expo-image-picker",
+      "expo-media-library",
+      "expo-sqlite",
+      "expo-mail-composer"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ebd67945-4593-40b4-9a3c-24b611c71391"
+      }
+    }
+  }
+}

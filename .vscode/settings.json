@@ -1,0 +1,10 @@
+{
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "java.import.gradle.enabled": false,
+  "java.import.gradle.wrapper.enabled": false,
+  "files.exclude": {
+    "**/node_modules/**/android": true
+  },
+  "java.compile.nullAnalysis.mode": "automatic",
+  "postman.settings.dotenv-detection-notification-visibility": false
+}
